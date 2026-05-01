@@ -65,4 +65,4 @@ python .agents/skills/shipment-date-normalizer/scripts/normalize_shipment.py --s
 
 ## Video Walkthrough
 
-[Add your video link here]
+https://youtu.be/kMES4PJgvoI
